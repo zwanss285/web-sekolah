@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1 {
+    margin: 0;
+    font-size: 4.5vh;
+}
+
+h4 {
+    font-size: 3.5vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+nav {
+    position: fixed;
+    border-bottom: 2px solid rgb(97, 38, 38);
+    z-index: 3;
+}
+
+ul {
+    display: flex;
+    padding: 0;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+ul li {
+    list-style: none;
+    margin: 5px 10px;
+}
+
+ul:hover a {
+    color: rgb(82, 59, 41);
+}
+
+ul:hover a:hover {
+    color: rgb(255, 200, 0);
+    transition: 1s;
+}
+
+a {
+    text-decoration: none;
+    font-size: 3.5vh;
+    font-weight: bold;
+    color: white;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(255, 43, 43, 0.703);
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .flex {
+    align-items: center;
+}
+
+nav .container {
+    padding-bottom: 2px;
+}
+
+.flex-second {
+    display: flex;
+    gap: 400px;
+    align-items: center;
+    text-align: center;
+}
+
+.logo {
+    max-width: 3%;
+    padding-left: 15px;
+    margin-left: 50px;
+}
+
+.navigation .flex {
+    align-items: center;
+}
+
+.find input {
+    margin-right: 30px;
+    padding: 10px;
+    background-color: rgba(255, 105, 105, 0.834);
+    border: 1px solid white;
+    color: white;
+}
+
+
+section {
+    margin: 0;
+    padding: 0;
+}
+
+.background {
+    background-image: url('red-buildings-households.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    padding: 150px;
+    position: relative;
+}
+
+.nama {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 100px rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.container-card {
+    position: relative;
+    max-width: 1400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 50px;
+}
+
+.container-card .card {
+    position: relative;
+    max-width: 300px;
+    height: 215px;
+    background-color: white;
+    margin: 25px 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.7s ease-in-out;
+}
+
+.container-card .card:hover {
+    height: 420px;
+}
+
+.container-card .card .card-img {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    top: -60px;
+    left: 20px;
+    z-index: 2;
+}
+
+.container-card .card .card-img img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.container-card .card .content {
+    position: relative;
+    margin-top: -140px;
+    padding: 10px 15px;
+    align-items: center;
+    color: black;
+    z-index: 1;
+    opacity: 0;
+    transition: 0.7s ease-in-out;
+}
+
+.container-card .card:hover .content {
+    position: relative;
+    opacity: 1;
+    margin-top: -20px;
+    transition-delay: 0.3s;
+}
+
+
+footer {
+    margin: 0;
+    padding: 0;
+}
+
+.acc {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.social-account {
+    position: relative;
+    justify-content: center;
+    display: flex;
+    gap: 0px;
+}
+
+.social-account a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 40px;
+    color: black;
+    text-decoration: none;
+    transition: 0.7s;
+}
+
+.icon{
+    max-width: 50%;
+}
+
+.social-account a:hover {
+    transform: scale(1.1);
+    color: white;
+} 
+
+.copyright {
+    display: flex;
+    justify-content: center;
+
+}
